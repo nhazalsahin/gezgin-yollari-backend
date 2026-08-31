@@ -1,0 +1,11 @@
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Efes Antik Kenti Turu', '2 Gün 1 Gece', 'Antik Efes kenti, Meryem Ana Evi ve Şirince köyü gezisi dahil.', 2200, 'efes.jpg', 'İzmir');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Pamukkale Termal Turu', '2 Gün 1 Gece', 'Beyaz travertenler, termal havuzlar ve Hierapolis antik kenti ziyareti.', 2800, 'pamukkale.jpg', 'Denizli');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Fethiye Yamaç Paraşütü Paketi', '4 Gün 3 Gece', 'Ölüdeniz yamaç paraşütü, Kelebekler Vadisi ve tekne turu dahil.', 5200, 'fethiye.jpg', 'Fethiye');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Bodrum Tekne Turu', '3 Gün 2 Gece', 'Koylar arası tekne turu, dalış ve gün batımı yemeği dahil.', 4700, 'bodrum.jpg', 'Bodrum');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Trabzon Yayla Turu', '3 Gün 2 Gece', 'Uzungöl, Sümela Manastırı ve yayla evlerinde konaklama dahil.', 3600, 'trabzon.jpg', 'Trabzon');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('İstanbul Boğaz Turu', '2 Gün 1 Gece', 'Boğaz vapur turu, Topkapı Sarayı ve Kapalıçarşı gezisi.', 3100, 'istanbul.jpg', 'İstanbul');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Konya Mevlana Kültür Turu', '1 Gün', 'Mevlana Müzesi, Sema gösterisi ve tarihi çarşı gezisi.', 950, 'konya.jpg', 'Konya');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Van Gölü ve Akdamar Turu', '4 Gün 3 Gece', 'Akdamar Adası, Van Kalesi ve Muradiye Şelalesi gezisi dahil.', 4300, 'van.jpg', 'Van');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Assos Antik Liman Turu', '2 Gün 1 Gece', 'Antik Assos kenti, gün batımı ve zeytinlik köy gezisi dahil.', 2500, 'assos.jpg', 'Çanakkale');
+INSERT INTO turlar (baslik, sure, aciklama, fiyat, resim_yolu, konum) VALUES ('Marmaris Yat Turu', '3 Gün 2 Gece', 'Özel yat ile koy koy gezi, yüzme molaları ve akşam yemeği dahil.', 5800, 'marmaris.jpg', 'Marmaris');
+COMMIT;
